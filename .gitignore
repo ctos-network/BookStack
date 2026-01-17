@@ -1,0 +1,9 @@
+# Exclude data directories
+data/
+*_data/
+*_db/
+*.env
+
+# Include compose file
+!docker-compose.yml
+!README.md
